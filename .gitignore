@@ -1,0 +1,62 @@
+# ESP-IDF build artifacts
+/build/
+/sdkconfig
+/sdkconfig.old
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# Generated binaries
+*.bin
+*.elf
+*.map
+
+# VSCode
+.vscode/
+
+# CLion
+.idea/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+
+# Logs
+*.log
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# ESP-IDF managed components cache
+managed_components/
+
+# ccache
+.ccache/
+
+# Local environment
+export.sh
+
+
+# Local secrets
+bootstrap_config.hpp
+secrets.hpp
+keys/
+
+
+.cache/
